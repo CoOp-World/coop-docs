@@ -25,11 +25,12 @@ The Coop Game is an innovative blend of various technologies designed to create 
 
 ### Additional Services
 
-1. **Admin Panel**: An admin panel provides access to analytical data and information for each user. This panel helps researchers and administrators manage and analyze game data effectively.
-   - [Admin Panel Platform](https://prolific-survey-xpdmwwgl7a-lm.a.run.app/login){:target="\_blank"}
+1. **Admin Panel**: An admin panel provides access to analytical data and information for each user. This panel helps researchers and administrators manage and analyze game data effectively. Not actively maintained — see the [Admin Panel page]({% link docs/Addons/Admin-Panel.md %}) for its status and for a note on a URL that was corrected here on 2026-12-15.
+   - [Admin Panel Platform](https://admin-panel-791222378113.europe-central2.run.app/login){:target="\_blank"}
    - [GitHub Repository](https://github.com/Etelis/Coop-Admin-Panel){:target="\_blank"}
 2. **PDF Creator**: A service for creating PDFs with participant information, facilitating the documentation and analysis of individual progress and data.
-3. **Prolific Survey Template**: This template is used for running examinations and gathering survey data, supporting the research component of the project.
+3. **Prolific Survey Template**: The participant-facing interface for Prolific studies, where a participant enters their completion code and answers the demographic and feedback questions. Backed by the `prolific-*` cloud functions and the `prolific/participants` collection.
+   - [Prolific Survey](https://prolific-survey-791222378113.europe-central2.run.app){:target="\_blank"}
 4. **Coop Game Website**: This website is the main entry point for the Coop Game. It provides information about the game, its features, and how to get started.
    - [Coop Game Website](https://www.coopworld.net){:target="\_blank"}
    - [GitHub Repository](https://github.com/CoOp-World/Co-Op-Website){:target="\_blank"}
